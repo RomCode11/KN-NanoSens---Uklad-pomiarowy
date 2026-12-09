@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Nanosens.Core/Nanosens.Core.csproj" />
+  <Project Path="Nanosens.Desktop/Nanosens.Desktop.csproj" />
+</Solution>
